@@ -34,7 +34,7 @@ TypeScript and Tailwind CSS.
 A personal AI assistant built with Python, Flask and SQLite,
 featuring authentication, chat history and memory management.
 
-[Visit Website] (https://jarvis-ai-ysk3.onrender.com/)
+[Visit Website](https://jarvis-ai-ysk3.onrender.com/)
 
 ---
 
